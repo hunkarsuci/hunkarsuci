@@ -4,7 +4,7 @@
 
 ### Aerospace GNC & Avionics
 
-**Flight Dynamics · State Estimation · Embedded C/C++ · RF & Antenna Systems**
+**Flight Dynamics/Control · State Estimation · Embedded C/C++ · Electronic Warfare**
 
 M.Sc. Mechanical Engineering (Maschinenwesen) student at the Technical University of Munich
 
@@ -26,7 +26,7 @@ My experience includes production C++/Qt development, avionics software testing,
 | **State Estimation & Autonomy** | Kalman filtering, error-state estimation, visual-inertial odometry, sensor fusion, UAV navigation, and numerical verification |
 | **Avionics & Embedded Software** | C/C++, Qt/PyQt, MATLAB/Simulink, hardware interfaces, deterministic software, automated testing, and CI |
 | **Verification & Integration** | SIL/HIL, LabVIEW/DAQ, sensor simulation, calibration, traceable regression testing, CAN, UART, and Ethernet |
-| **RF & Antenna Systems** | Current antenna-engineering coursework, building on SDR front-end, GNSS telemetry, and SATCOM link-budget experience |
+| **Electronic Warfare** | Current Electronic Warfare and AI Systems implementation learning |
 
 ## Engineering experience
 
