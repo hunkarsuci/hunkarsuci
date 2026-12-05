@@ -41,6 +41,7 @@ Three independent educational projects under development. The repositories curre
 - **Airbus Defence and Space:** LabVIEW-based HIL/DAQ automation, laboratory interfaces and sensor simulation.
 - **Rohde & Schwarz:** C++/Qt software development, regression testing and CI integration.
 - **Qualcomm:** Embedded software and hardware work for ADAS/AD laboratory systems.
+- **BMW Group**
 - **TUM Institute of Flight System Dynamics:** Avionics software testing and data visualization.
 - **TUM / WARR:** Student research and engineering activities.
 
