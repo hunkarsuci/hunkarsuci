@@ -14,7 +14,7 @@ My current learning priorities are optimal and robust control, navigation and mu
 
 ## Current research
 
-**Master's thesis — Reinforcement Learning for Autonomous Racing**
+**Master's thesis - Reinforcement Learning for Autonomous Racing**
 
 Research in collaboration with TUM Formula Racing, focused on reinforcement learning for autonomous racing. Thesis materials and team data are not included in this public portfolio.
 
@@ -61,8 +61,8 @@ I aim to document assumptions, coordinate conventions and model limitations, dis
 
 ## Education
 
-- M.Sc. Mechanical Engineering, Technical University of Munich — expected September 2027
-- Graduate studies in Aerospace Engineering, TUM, 2021–2026
+- M.Sc. Mechanical Engineering, Technical University of Munich - expected September 2027
+- Graduate studies in Aerospace Engineering, TUM, 2021-2026
 - B.Sc. Mechanical Engineering and B.Sc. Automotive Engineering, Çukurova University
 
 Open to graduate opportunities in GNC, flight dynamics, control systems, modeling and simulation, and embedded engineering.
