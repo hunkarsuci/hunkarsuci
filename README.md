@@ -1,4 +1,4 @@
-<img src="assets/autonomy-dashboard-v9.svg" width="100%" alt="Hünkar Suci: Guidance, Navigation and Control at TUM. Animated flight HUD, conceptual autonomous systems architecture and engineering focus.">
+<img src="assets/autonomy-dashboard-v10.svg" width="100%" alt="Hünkar Suci: Guidance, Navigation and Control at TUM. Animated flight HUD, conceptual autonomous systems architecture and engineering focus.">
 
 <p align="center"><strong>ENGINEERING HANGAR</strong></p>
 
