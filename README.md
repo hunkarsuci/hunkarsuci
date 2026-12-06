@@ -1,1 +1,1 @@
-<img src="assets/autonomy-flight-hud.svg" width="100%" alt="Hünkar Suci — Guidance, Navigation &amp; Control at TUM. Animated avionics and autonomous racing portfolio.">
+<img src="assets/autonomy-dashboard.svg" width="100%" alt="Hünkar Suci: Guidance, Navigation and Control at TUM. Animated flight HUD, autonomous systems architecture, engineering projects and contribution snapshot.">
